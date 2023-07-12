@@ -6,7 +6,7 @@
 
 ---
 
-* #### [SETUP INSTRUCTIONS](https://github.com/lopperman/jira-issue-analysis/wiki/Setup-Instructions)
+* #### [SETUP INSTRUCTIONS](https://github.com/lopperman/jira-issue-analysis/wiki)
 
 * #### JQL SNIPPETS
 
