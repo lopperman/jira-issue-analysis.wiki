@@ -2,6 +2,9 @@
 <p align="center"><img src="https://github.com/lopperman/jira-issue-analysis/blob/master/images/welcome.png" width="400"/></p>
 ---
 
+### VIDEOS
+* (Filtering Change Logs by Change Log Item Fields](https://drive.google.com/file/d/14O5UMiFfrU18F8yp8-_ZpP4XaymovIzh/view?usp=sharing)
+
 ### HELP PAGES - COMING SOON
 
 ---
